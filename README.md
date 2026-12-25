@@ -92,8 +92,7 @@ Development of an Android application for managing and organizing industrial mac
 ## Certifications & Activities
 
 - Cisco Networking Fundamentals — Cisco Online Training.
-- Cybersecurity Workshop — EPI Digital School.
-- Active involvement in technical and cybersecurity activities through ATAST and Securinet.
+- Active involvement in technical and cybersecurity activities 
 
 ---
 
